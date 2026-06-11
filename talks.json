@@ -1,0 +1,38 @@
+[
+  {
+    "title": "The Future of AI",
+    "speakers": ["Jane Doe", "John Smith"],
+    "categories": ["AI", "Machine Learning"],
+    "description": "Exploring the next decade of artificial intelligence."
+  },
+  {
+    "title": "Web Performance in 2026",
+    "speakers": ["Alice Wong"],
+    "categories": ["Web", "Performance"],
+    "description": "Advanced techniques for lightning-fast web applications."
+  },
+  {
+    "title": "Cloud Native Architectures",
+    "speakers": ["Bob Ross"],
+    "categories": ["Cloud", "DevOps"],
+    "description": "Building resilient systems with Kubernetes and beyond."
+  },
+  {
+    "title": "Cybersecurity Trends",
+    "speakers": ["Eve Miller", "Charlie Brown"],
+    "categories": ["Security", "Privacy"],
+    "description": "Protecting your infrastructure in an evolving threat landscape."
+  },
+  {
+    "title": "The Rise of Rust",
+    "speakers": ["David Tennant"],
+    "categories": ["Systems", "Rust"],
+    "description": "Why Rust is becoming the language of choice for system programming."
+  },
+  {
+    "title": "Quantum Computing Basics",
+    "speakers": ["Sarah Connor"],
+    "categories": ["Quantum", "Future"],
+    "description": "A beginner's guide to the world of qubits and superposition."
+  }
+]
